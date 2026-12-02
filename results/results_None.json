@@ -1,0 +1,82 @@
+[
+  {
+    "Preprocessing": "None",
+    "Model": "Logistic Regression",
+    "Accuracy": 0.8975,
+    "Macro-F1": 0.897338,
+    "F1_Sports": 0.860679,
+    "F1_World": 0.869133,
+    "F1_Business": 0.955091,
+    "F1_SciTech": 0.904448
+  },
+  {
+    "Preprocessing": "None",
+    "Model": "Deep Neural Network",
+    "Accuracy": 0.893833,
+    "Macro-F1": 0.89335,
+    "F1_Sports": 0.859446,
+    "F1_World": 0.865085,
+    "F1_Business": 0.950531,
+    "F1_SciTech": 0.898339
+  },
+  {
+    "Preprocessing": "None",
+    "Model": "LSTM_V1",
+    "Accuracy": 0.880333,
+    "Macro-F1": 0.879546,
+    "F1_Sports": 0.83787,
+    "F1_World": 0.856999,
+    "F1_Business": 0.944355,
+    "F1_SciTech": 0.87896
+  },
+  {
+    "Preprocessing": "None",
+    "Model": "Bidirectional_LSTM_V1",
+    "Accuracy": 0.879583,
+    "Macro-F1": 0.879134,
+    "F1_Sports": 0.841646,
+    "F1_World": 0.848745,
+    "F1_Business": 0.946446,
+    "F1_SciTech": 0.879698
+  },
+  {
+    "Preprocessing": "None",
+    "Model": "GRU_V1",
+    "Accuracy": 0.8765,
+    "Macro-F1": 0.875968,
+    "F1_Sports": 0.831441,
+    "F1_World": 0.851482,
+    "F1_Business": 0.946031,
+    "F1_SciTech": 0.874917
+  },
+  {
+    "Preprocessing": "None",
+    "Model": "Bidirectional_GRU_V1",
+    "Accuracy": 0.872083,
+    "Macro-F1": 0.871155,
+    "F1_Sports": 0.821519,
+    "F1_World": 0.85,
+    "F1_Business": 0.947697,
+    "F1_SciTech": 0.865404
+  },
+  {
+    "Preprocessing": "None",
+    "Model": "SimpleRNN_V1",
+    "Accuracy": 0.841417,
+    "Macro-F1": 0.840521,
+    "F1_Sports": 0.787814,
+    "F1_World": 0.7993,
+    "F1_Business": 0.920993,
+    "F1_SciTech": 0.853979
+  },
+  {
+    "Preprocessing": "None",
+    "Model": "Bidirectional_SimpleRNN_V1",
+    "Accuracy": 0.840917,
+    "Macro-F1": 0.839492,
+    "F1_Sports": 0.790823,
+    "F1_World": 0.799605,
+    "F1_Business": 0.921885,
+    "F1_SciTech": 0.845653
+  }
+]
