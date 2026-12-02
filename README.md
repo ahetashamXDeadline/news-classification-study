@@ -3,7 +3,6 @@
 A controlled comparative study evaluating **eight classification architectures** across **three text preprocessing regimes** on a four-class news headline and description benchmark (Sports, World News, Business, and Science & Technology).
 
 **Course:** CSE440 — Natural Language Processing (Group 09), Brac University  
-**Authors:** Mahamudul Islam Shaikh (`23241017`) & Ahetasham Shifat (`23201216`)  
 **Paper:** [Multi_Class_News_Classification_Study.pdf](docs/Multi_Class_News_Classification_Study.pdf)
 
 ---
